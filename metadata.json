@@ -1,0 +1,7 @@
+{
+  "name": "LensCraft AI Prompt Generator",
+  "description": "Upload a photo to generate professional AI image creation prompts based on its style and content.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
